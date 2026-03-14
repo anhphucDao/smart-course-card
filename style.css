@@ -1,3 +1,12 @@
+/*
+  .card        → flex, center, gap:20px, pad:16px, max-w:700px, white, r:16px, shadow
+  .card img    → 240×135px, r:10px, object-fit:cover
+  .card h2     → 1.1rem, bold, #1a1a2e, margin:0 0 6px 0
+  .card p      → 0.9rem, #6b7280, margin:0
+  .enroll-btn  → block, mt:16px, pad:10px 24px, #1565c0, white, r:8px, no-border
+  @media: max-width: 600px → .card: flex-direction: column, image 100% width, height 180px
+*/
+
 body {
   margin: 0;
   font-family: sans-serif;
@@ -7,41 +16,3 @@ body {
   align-items: center;
   background: linear-gradient(135deg, #1a1f3a, #0b3b2c);
 }
-
-/* .card
-   ───────────────────────────────
-   display: flex  |  gap: 20px  |  padding: 16px
-   max-width: 700px
-   background: white
-   border-radius: 16px
-   box-shadow: 0 8px 30px rgba(0,0,0,0.3)          */
-
-
-/* .card img
-   ───────────────────────────────
-   width: 240px  |  height: 135px
-   border-radius: 10px
-   object-fit: cover                                */
-
-
-/* .card h2
-   ───────────────────────────────
-   font-size: 1.1rem  |  font-weight: 700
-   color: #1a1a2e
-   margin: 0 0 6px 0                                */
-
-
-/* .card p
-   ───────────────────────────────
-   font-size: 0.9rem  |  color: #6b7280
-   margin: 0                                        */
-
-
-/* .enroll-btn
-   ───────────────────────────────
-   display: block  |  margin-top: 16px
-   padding: 10px 24px
-   background: #1565c0  |  color: white
-   border: none  |  border-radius: 8px
-   cursor: pointer
-   font-size: 0.9rem  |  font-weight: 600           */
