@@ -14,7 +14,7 @@ myBtn.addEventListener('_______', () => {
   myBtn.innerText = '_______';
 
   // ── ADVANCED ─────────────────────────────────────────
-  // Before starting: DELETE the myBtn.innerText line above ↑
+  // Before starting: DELETE the myBtn.innerText and confetti() lines above ↑
 
   // 5. Show a "processing" state first
   // myBtn.innerText = 'Processing...';
@@ -23,6 +23,7 @@ myBtn.addEventListener('_______', () => {
   // setTimeout(() => {
 
   //   myBtn.innerText = 'Enrolled!';
+  //   confetti();
 
   //   // Save progress to the browser's "Storage Bag" (localStorage)
   //   localStorage.setItem('_______', '_______');
